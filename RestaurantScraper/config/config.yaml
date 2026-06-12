@@ -1,0 +1,40 @@
+# Task 2 - Restaurant Data Scraper Configuration
+
+google_places_api_key: "YOUR_GOOGLE_PLACES_API_KEY"
+serp_api_key: "YOUR_SERPAPI_KEY"
+
+input_zip_folder: "data/"
+output_dir: "output"
+logs_dir: "logs"
+
+request:
+  timeout: 30
+  max_retries: 3
+  retry_delay: 3
+  rate_limit_delay: 2
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+output_filename: "restaurant_data_output.xlsx"
+missing_report_filename: "missing_data_report.xlsx"
+
+menu_sheet_name: "Menu"
+links_sheet_name: "External Shop Links"
+
+menu_columns:
+  - "Shop Name"
+  - "Shop Code"
+  - "Name"
+  - "Description"
+  - "Price"
+
+links_columns:
+  - "Shop Name"
+  - "Shop Code"
+  - "Uber Eats Link"
+  - "DoorDash Link"
+
+missing_columns:
+  - "Shop Name"
+  - "Shop Code"
+  - "Place ID"
+  - "Failure Reason"
